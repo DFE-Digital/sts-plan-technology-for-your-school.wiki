@@ -100,7 +100,7 @@ Office (ICO) via their website at https://ico.org.uk/concerns/
 
 ### Last updated
 We may need to update this privacy notice periodically, so we recommend that you revisit 
-this information from time to time. This version was last updated on 21/12/2022
+this information from time to time. This version was last updated on 04/12/2023
 
 ### Contact Info:
 If you have any questions about how your personal information will be used, please contact 
